@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Document Archiving System | Kareem Zein</title>
+
+    <meta name="description"
+        content="Case study: an on-premise document archiving system built with ASP.NET Core, gRPC, PostgreSQL and Redis. In progress.">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://kareem-zein.com/projects/archiving-system/">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+
+    <meta property="og:title" content="Document Archiving System | Kareem Zein">
+
+    <meta property="og:description"
+        content="Case study: an on-premise document archiving system built with ASP.NET Core, gRPC, PostgreSQL and Redis. In progress.">
+
+    <meta property="og:url" content="https://kareem-zein.com/projects/archiving-system/">
+
+    <meta property="og:site_name" content="Kareem Zein">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary">
+
+    <meta name="twitter:title" content="Document Archiving System | Kareem Zein">
+
+    <meta name="twitter:description"
+        content="Case study: an on-premise document archiving system built with ASP.NET Core, gRPC, PostgreSQL and Redis. In progress.">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta property="og:image" content="https://kareem-zein.com/og.png">
+    <meta name="twitter:image" content="https://kareem-zein.com/og.png">
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+        <div class="container navbar">
+
+            <a href="/" class="logo">
+                Kareem<span>-</span>Zein
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-navigation"
+                aria-label="Open navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav id="site-navigation" class="nav-links" aria-label="Main navigation">
+                <a href="/about/" aria-current="page">About</a>
+                <a href="/experience/">Experience</a>
+                <a href="/projects/">Projects</a>
+                <a href="/contact/">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <main id="main">
+        <section class="page-hero project-detail-hero">
+            <div class="container"><a href="/projects/" class="back-link">← Back to projects</a>
+                <div class="project-detail-meta"><span class="project-type">Client-Server System</span><span
+                        class="project-status"><span class="status-dot"></span> In progress</span></div>
+                <h1>Document Archiving System <span>On-premise document storage and retrieval.</span></h1>
+                <p class="page-hero-description">An ASP.NET Core and gRPC backend with a WPF desktop client. The source
+                    code is not public.</p>
+                <div class="hero-actions"><a href="/contact/" class="button button-primary">Ask about this project</a><a
+                        href="/projects/" class="button button-secondary">All Projects</a></div>
+            </div>
+        </section>
+        <section class="section section-surface">
+            <div class="container">
+                <div class="section-header"><span class="section-label">01 / Overview</span>
+                    <h2>Documents on your own servers, <span>with fields you define.</span></h2>
+                </div>
+                <div class="project-detail-grid">
+                    <div class="project-detail-content">
+                        <p>Organizations need to store and retrieve documents, video, images and text on their own
+                            servers, with fields that differ from one document type to another.</p>
+                        <p>The system provides custom user management and dynamic document schemas with configurable
+                            fields, with Arabic and English localization.</p>
+                    </div>
+                    <div class="project-fact-card">
+                        <div class="project-fact"><span>Backend</span><strong>ASP.NET Core, gRPC</strong></div>
+                        <div class="project-fact"><span>Client</span><strong>WPF</strong></div>
+                        <div class="project-fact"><span>Data</span><strong>PostgreSQL, Redis</strong></div>
+                        <div class="project-fact"><span>Delivery</span><strong>Docker Compose</strong></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-header"><span class="section-label">02 / Design</span>
+                    <h2>Clear layers, <span>explicit data flow.</span></h2>
+                </div>
+                <div class="project-problem">
+                    <div class="project-problem-marker">01</div>
+                    <div>
+                        <h3>Architecture</h3>
+                        <p>Clean Architecture with Repository and Unit of Work, and CQRS with MediatR for authentication
+                            and user management.</p>
+                    </div>
+                </div>
+                <div class="project-problem">
+                    <div class="project-problem-marker">02</div>
+                    <div>
+                        <h3>Data</h3>
+                        <p>PostgreSQL through EF Core, with user-defined field values in JSONB. Redis holds sessions and
+                            cached profiles.</p>
+                    </div>
+                </div>
+                <div class="project-problem">
+                    <div class="project-problem-marker">03</div>
+                    <div>
+                        <h3>File transfer</h3>
+                        <p>Chunked upload and download over gRPC, with SHA-512 file hashing.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section section-surface">
+            <div class="container">
+                <div class="section-header"><span class="section-label">03 / Security</span>
+                    <h2>Access is checked <span>on the server.</span></h2>
+                </div>
+                <div class="project-problem">
+                    <div class="project-problem-marker">01</div>
+                    <div>
+                        <h3>Sessions</h3>
+                        <p>JWT access tokens, refresh token rotation and server-side session validation.</p>
+                    </div>
+                </div>
+                <div class="project-problem">
+                    <div class="project-problem-marker">02</div>
+                    <div>
+                        <h3>Authorization</h3>
+                        <p>Permission-based authorization.</p>
+                    </div>
+                </div>
+                <div class="project-problem">
+                    <div class="project-problem-marker">03</div>
+                    <div>
+                        <h3>Protection</h3>
+                        <p>Password hashing and rate limiting.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>
+                © 2026 Kareem Zein
+            </p>
+            <div class="footer-links">
+                <a href="https://github.com/Kareem-Zein" target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+                <a href="https://www.linkedin.com/in/kareem-zein-" target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="/js/script.js"></script>
+
+</body>
+
+</html>

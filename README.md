@@ -1,169 +1,130 @@
-# Hi there, I'm Kareem Zein
+<div align="center">
 
-**.NET Backend Engineer | ASP.NET Core & SQL Server | ERP Systems | API & Database Performance**
+<img width="100%" src="assets/system-boot.gif" alt="Kareem Zein — engineering identity" />
 
-[![Website](https://img.shields.io/badge/Website-kareem--zein.com-000000?style=for-the-badge)](https://kareem-zein.com)
-[![Email](https://img.shields.io/badge/Email-contact%40kareem--zein.com-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:contact@kareem-zein.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kareem_Zein-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/kareem-zein-)
+# Kareem Zein
 
----
+**.NET Backend Engineer · Enterprise Software · Data-Intensive Applications**
 
-## 🚀 About Me
+C# / .NET · ASP.NET Core · SQL Server · PostgreSQL
 
-I'm a **.NET Backend Engineer** with **3+ years of professional experience** building and maintaining production ERP and enterprise software systems.
+[Portfolio](https://kareem-zein.com) · [LinkedIn](https://www.linkedin.com/in/kareem-zein-) · [Email](mailto:contact@kareem-zein.com)
 
-My strongest areas include:
-
-* **ASP.NET Core Web APIs**
-* **C# / .NET / EF Core**
-* **SQL Server & T-SQL**
-* **Query and index optimization**
-* **Backend performance**
-* **Legacy backend modernization**
-* **High-volume transactional systems**
-* **WPF and desktop applications**
-
-I enjoy working on existing .NET systems where the challenge is not simply adding another feature, but understanding the underlying architecture, database behavior, performance bottlenecks, and maintainability problems.
-
-I also build open-source .NET tools and libraries, including **KZ.FileHash**, a file and stream hashing library designed around asynchronous processing and controlled memory usage.
-
-**Currently open to international remote backend engineering roles, freelance engagements, and relocation opportunities.**
+</div>
 
 ---
 
-## 🛠️ Technical Stack
+## Engineering profile
 
-### Languages & Frameworks
+I build and maintain software where business rules, data access, and application behavior meet.
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge\&logo=c-sharp\&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core_Web_API-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![EF Core](https://img.shields.io/badge/EF_Core-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge\&logo=c%2B%2B\&logoColor=white)
-![WPF](https://img.shields.io/badge/WPF-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
+My professional background is in enterprise ERP software, working with C#, C++, WPF, and SQL Server. That experience shaped how I approach backend engineering: understand the business workflow, identify where the actual cost or risk lives, and make changes that remain maintainable after release.
 
-### Databases & Querying
+Alongside production ERP work, I build .NET applications and reusable components. My current technical interests include backend architecture, database performance, asynchronous processing, and resource-aware file operations.
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![LINQ](https://img.shields.io/badge/LINQ-512BD4?style=for-the-badge\&logo=dotnet\&logoColor=white)
-![Query Tuning](https://img.shields.io/badge/Query_Tuning-Performance-2ea44f?style=for-the-badge)
+```yaml
+name: Kareem Zein
+role: .NET Backend Engineer
+experience: 3+ years in professional software engineering
+primary_language: C#
+platform: .NET
+production_domain: Enterprise ERP
+focus:
+  - Backend application development
+  - SQL Server and data-access performance
+  - Maintainable system design
+  - Asynchronous and stream-based processing
+  - Authentication and authorization
+```
 
-### Tools & Environment
+## What I work on
 
-![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge\&logo=visualstudio\&logoColor=white)
-![SSMS](https://img.shields.io/badge/SSMS-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge\&logo=postman\&logoColor=white)
+| Area | Practical experience |
+| --- | --- |
+| Backend | C#, .NET, ASP.NET Core Web API, REST, gRPC |
+| Data | SQL Server, T-SQL, PostgreSQL, EF Core, Redis |
+| Application design | Clean Architecture, CQRS, SOLID, Repository, Unit of Work |
+| Security | JWT, refresh-token rotation, permission-based authorization, Argon2id |
+| Performance | Query tuning, indexing, stored procedures, streaming, pooled buffers |
+| Tooling | Docker Compose, GitHub Actions, BenchmarkDotNet, Git |
+| Desktop | WPF, MVVM |
 
----
+The technologies above reflect a combination of professional work and independent projects; they are not all used in the same production system.
 
-## 📦 NuGet Packages
+## Selected engineering work
 
-### [KZ.FileHash](https://www.nuget.org/packages/KZ.FileHash)
+### KZ.FileHash — .NET file and stream hashing
 
-A lightweight .NET library for calculating cryptographic hashes of files and streams asynchronously.
+A reusable .NET library for calculating cryptographic hashes from files and streams.
 
-Designed for applications that need reliable file hashing while keeping memory usage controlled.
+**Implementation details**
+- Calculates multiple supported algorithms during a single read of the input.
+- Processes data incrementally rather than loading an entire file into memory.
+- Uses asynchronous I/O and pooled buffers.
+- Supports cancellation and optional progress reporting.
+- Supports seekable and non-seekable streams.
+- Includes unit tests, BenchmarkDotNet benchmarks, and a GitHub Actions publishing workflow.
 
-Key capabilities include:
+**Target frameworks:** .NET 8, .NET 9, and .NET 10  
+**Distribution:** NuGet · **License:** MIT
 
-* Multiple hashing algorithms
-* Asynchronous processing
-* Progress reporting
-* Cancellation support
-* File and stream processing
-* Support for non-seekable streams
+[Source code](https://github.com/Kareem-Zein/KZ.FileHash) · [NuGet package](https://www.nuget.org/packages/KZ.FileHash)
 
----
+### Document Archiving System — on-premise client-server application
 
-## 🌟 Featured Project
+An in-progress document storage and retrieval system built around an ASP.NET Core/gRPC backend and a WPF desktop client. The source code is private.
 
-### [File Hash Generator & Validator](https://github.com/Kareem-Zein/FileHashGeneratorAndValidator)
+**System design**
+- Clean Architecture with Repository and Unit of Work.
+- CQRS with MediatR for authentication and user-management workflows.
+- PostgreSQL through EF Core, including JSONB for user-defined document fields.
+- Redis for sessions and cached profiles.
+- Chunked gRPC upload and download with SHA-512 file hashing.
+- JWT access tokens, refresh-token rotation, server-side session validation, and permission-based authorization.
 
-A lightweight open-source desktop application for generating and validating file hashes locally.
+[Architecture case study](https://kareem-zein.com/projects/archiving-system/)
 
-The application uses **[KZ.FileHash](https://www.nuget.org/packages/KZ.FileHash)** as its reusable hashing core.
+### File Hash Generator & Validator — Windows desktop application
 
-Key characteristics:
+A WPF application for generating cryptographic file hashes and checking files against expected checksums.
 
-* Local and offline file hashing
-* Hash generation and validation
-* Multiple hashing algorithms
-* Chunked stream processing
-* Controlled memory usage
-* Responsive WPF desktop interface
-* Self-contained distribution
+- Uses an MVVM structure with hashing logic separated into a dedicated service.
+- Integrates KZ.FileHash as its hashing engine.
+- Supports asynchronous processing, progress reporting, and cancellation.
+- Performs file processing locally.
 
-The application is built with **WPF-UI** and provides a modern Windows-inspired interface without requiring a pre-installed .NET runtime when distributed as a self-contained executable.
+[Source code](https://github.com/Kareem-Zein/FileHashGeneratorAndValidator)
 
----
+### Syrian Applications Store — backend product
 
-## 🏢 Previous Work
+Designed, developed, and deployed the ASP.NET Core Web API backend for a digital applications store. The service was hosted on IIS and discontinued after its first year of operation.
 
-### Syrian Applications Store — Discontinued
+## Engineering approach
 
-**Founder & Technical Architect**
+**Understand the workflow.** Start with the business requirement, existing behavior, and constraints before choosing an implementation.
 
-* Architected and deployed a digital marketplace platform serving users in Syria.
-* Designed the backend using **ASP.NET Core Web API**.
-* Followed REST-oriented API design principles.
-* Handled the platform end-to-end, from backend architecture through deployment and maintenance.
+**Measure the bottleneck.** Database and application performance work should be based on observed behavior, not assumptions.
 
----
+**Keep boundaries useful.** Architecture should make responsibilities clearer and change safer; unnecessary ceremony is not a goal.
 
-## 💼 Professional Experience
+**Respect resources.** Large files, database calls, allocations, and long-running operations deserve deliberate handling.
 
-### Senior Software Engineer — alameensoft
+**Leave code understandable.** Maintainability is part of delivery, especially in systems that outlive their original implementation.
 
-**2025 – 2026**
+## Professional experience
 
-Worked on enterprise software and ERP systems involving:
+- **.NET Technical Mentor & Code Reviewer — Tawjeh** · August 2026–Present
+- **Senior Software Engineer — alameensoft** · July 2025–July 2026
+- **Software Engineer — alameensoft** · January 2023–June 2025
 
-* C# / .NET development
-* C++
-* ERP modules and transactional workflows
-* SQL Server queries, indexes, and stored procedures
-* High-volume transactional data
-* Backend and WPF applications
-* Code reviews and engineering collaboration
+My professional experience includes enterprise ERP development, production feature delivery, SQL Server optimization, code reviews, and mentoring.
 
-### Software Engineer — alameensoft
+## Connect
 
-**2023 – 2025**
+I am open to international remote opportunities in .NET backend engineering, particularly work involving ASP.NET Core, enterprise applications, SQL Server, and performance-conscious data access.
 
-Worked across enterprise desktop and backend systems involving:
+- Portfolio: https://kareem-zein.com
+- LinkedIn: https://www.linkedin.com/in/kareem-zein-
+- Email: contact@kareem-zein.com
 
-* C# / .NET
-* C++
-* WPF
-* SQL Server
-* Query and database optimization
-* Transactional business processes
-* Production maintenance and troubleshooting
-
----
-
-## 📫 Contact
-
-I'm currently open to:
-
-* International remote backend engineering roles
-* Freelance .NET backend work
-* Performance and database optimization projects
-* Enterprise software opportunities
-* Relocation opportunities
-
-**Email:** [contact@kareem-zein.com](mailto:contact@kareem-zein.com)
-
-**Website:** https://kareem-zein.com
-
-**LinkedIn:** https://www.linkedin.com/in/kareem-zein-
-
----
-
-## 📊 GitHub Stats
-
-![Kareem's GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=Kareem-Zein\&show_icons=true\&theme=dark\&count_private=true)
-
-![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Kareem-Zein\&layout=compact\&theme=dark\&count_private=true)
+<sub>Built and maintained by Kareem Zein.</sub>

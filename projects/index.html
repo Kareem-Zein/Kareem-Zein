@@ -36,9 +36,13 @@
         content="Explore Kareem Zein's .NET projects, including KZ.FileHash and a desktop file hash generator and validator built with C#, .NET, async processing, and file streams.">
 
     <link rel="stylesheet" href="/css/style.css">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta property="og:image" content="https://kareem-zein.com/og.png">
+    <meta name="twitter:image" content="https://kareem-zein.com/og.png">
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
         <div class="container navbar">
@@ -65,7 +69,7 @@
     </header>
 
 
-    <main>
+    <main id="main">
 
         <!-- HERO -->
         <section class="page-hero">
@@ -90,6 +94,7 @@
         </section>
 
 
+
         <!-- PROJECTS -->
         <section class="section section-surface">
             <div class="container">
@@ -107,12 +112,43 @@
 
 
                 <div class="projects-list">
+                    <article class="project-showcase">
+                        <div class="project-showcase-number">01</div>
+                        <div class="project-showcase-content">
+                            <div class="project-showcase-heading">
+                                <div><span class="project-type">Backend System · In progress</span>
+                                    <h3>Document Archiving System</h3>
+                                </div>
+                            </div>
+                            <p class="project-showcase-description">An on-premise document archive: ASP.NET Core and
+                                gRPC backend, WPF desktop client.</p>
+                            <div class="project-features">
+                                <div><span>01</span><strong>Clean Architecture</strong>
+                                    <p>CQRS with MediatR for authentication and users.</p>
+                                </div>
+                                <div><span>02</span><strong>Secure Sessions</strong>
+                                    <p>Token rotation and server-side validation.</p>
+                                </div>
+                                <div><span>03</span><strong>Dynamic Schemas</strong>
+                                    <p>Configurable fields stored in JSONB.</p>
+                                </div>
+                                <div><span>04</span><strong>File Transfer</strong>
+                                    <p>Chunked gRPC transfer with SHA-512 hashing.</p>
+                                </div>
+                            </div>
+                            <div class="card-tags"><span>ASP.NET
+                                    Core</span><span>gRPC</span><span>PostgreSQL</span><span>Redis</span></div><a
+                                href="/projects/archiving-system/" class="button button-secondary project-button">View
+                                project details →</a>
+                        </div>
+                    </article>
+
 
                     <!-- KZ FILEHASH -->
                     <article class="project-showcase">
 
                         <div class="project-showcase-number">
-                            01
+                            02
                         </div>
 
                         <div class="project-showcase-content">
@@ -208,7 +244,7 @@
                     <article class="project-showcase">
 
                         <div class="project-showcase-number">
-                            02
+                            03
                         </div>
 
                         <div class="project-showcase-content">

@@ -59,9 +59,13 @@
     "codeRepository": "https://github.com/Kareem-Zein/FileHashGeneratorAndValidator"
 }
 </script>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <meta property="og:image" content="https://kareem-zein.com/og.png">
+    <meta name="twitter:image" content="https://kareem-zein.com/og.png">
 </head>
 
 <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
         <div class="container navbar">
@@ -88,7 +92,7 @@
     </header>
 
 
-    <main>
+    <main id="main">
 
         <!-- Hero -->
         <section class="page-hero project-detail-hero">
@@ -580,7 +584,7 @@
 ├── Services/
 │   └── FileHashService.cs
 │
-├── ViewModels/
+├── ViewsModels/
 │   └── MainWindowViewModel.cs
 │
 ├── Converters/
@@ -751,8 +755,8 @@
                         </h3>
 
                         <p>
-                            The project successful processing
-                            of files larger than 3 GB without memory spikes or
+                            The application has been tested successfully with
+                            files larger than 3 GB without memory spikes or
                             UI freezing.
                         </p>
 
@@ -1189,6 +1193,18 @@ Generate / Verify</code></pre>
 
         </section>
 
+        <section class="section section-surface">
+            <div class="container">
+                <div class="section-header"><span class="section-label">10 / Trade-offs</span>
+                    <h2>Trade-offs <span>and limits.</span></h2>
+                </div>
+                <div class="project-detail-content">
+                    <p>Keeping hashing in a separate library means the app has to be updated to pick up new library
+                        versions. It runs on Windows only, and a matching checksum does not prove that the checksum came
+                        from a trusted source.</p>
+                </div>
+            </div>
+        </section>
     </main>
 
 
